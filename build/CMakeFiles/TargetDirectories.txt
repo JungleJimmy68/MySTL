@@ -1,0 +1,3 @@
+F:/MySTL/build/CMakeFiles/ALL_BUILD.dir
+F:/MySTL/build/CMakeFiles/ZERO_CHECK.dir
+F:/MySTL/build/src/CMakeFiles/main.dir

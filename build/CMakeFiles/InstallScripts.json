@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"F:/MySTL/build/cmake_install.cmake",
+		"F:/MySTL/build/src/cmake_install.cmake",
+		"F:/MySTL/build/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
